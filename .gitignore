@@ -1,0 +1,9 @@
+# In Backend/
+node_modules/
+dist/
+.env          ← never push this
+
+# In Frontend/my-app/
+node_modules/
+dist/
+.env
